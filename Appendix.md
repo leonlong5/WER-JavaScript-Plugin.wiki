@@ -2,7 +2,7 @@ Event Payload
 
 Each event has its unique payload and has a common payload shared with all other events. 
 
-`Shared payload{`  
+* `Shared payload{`  
     `'ReportFrom'	        : "http://localhost:3000/",`  
     `'SubSessionId'  	: "e4f7f591-b1de-455f-a50d-ae7bfa022bed",`  
     `'AppType'      	: "Desktop",`  
@@ -14,7 +14,7 @@ Each event has its unique payload and has a common payload shared with all other
     `'DeviceType'	        : 'Desktop'`  
 `};`
 
-`AppStart payload`  
+* `AppStart payload`  
 `{`  
             `'eventType'             	: “LifeCycle”,`  
             `'eventName'             	: “appStart”,`  
@@ -25,7 +25,7 @@ Each event has its unique payload and has a common payload shared with all other
   `};`
 
 
-`AppEnd payload`  
+* `AppEnd payload`  
 `{`  
            `'eventType'             	: “LifeCycle”,`    
             `'eventName'             	: “appEnd”,`  
@@ -36,7 +36,7 @@ Each event has its unique payload and has a common payload shared with all other
 `};`
 
 
-`HeartBeat  payload`  
+* `HeartBeat  payload`  
 `{`  
             `'eventType'             	: “HeartBeat”,`  
             `'eventName'             	: “heartBeat”,`  
@@ -46,7 +46,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'ipAddress'             	: “50.79.215.41”`  
 `};`
 
-`Click event payload`  
+* `Click event payload`  
 `{`  
             `'eventType'             	: “UserAction”,`  
             `'eventName'             	: “click”,`  
@@ -61,7 +61,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'ipAddress'             	: “50.79.215.41”`  
   `};`
 
-`Touchstart event payload`  
+* `Touchstart event payload`  
 `{`  
             `'eventType'             	: “UserAction”,`  
             `'eventName'             	: “click”,`  
@@ -76,7 +76,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'ipAddress'             	: “50.79.215.41”`  
   `};`
 
-`Follow event payload`  
+* `Follow event payload`  
 `{`  
             `'eventType'             	: “UserAction”,`  
             `'eventName'             	: “follow”,`  
@@ -88,7 +88,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'videoId'             	: “1876”  `  
 `};`
 
-`Unfollow payload`  
+* `Unfollow payload`  
 `{`  
             `'eventType'             	: “UserAction”,`  
             `'eventName'             	: “unfollow”,`  
@@ -100,7 +100,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'vidoeId'             	: “1876”  `  
 `};`
 
-`FacebookShare event payload`  
+* `FacebookShare event payload`  
 `{`  
             `'eventType'             	: “UserAction”,`   
             `'eventName'             	: “facebookShare”,`  
@@ -111,7 +111,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'assetId'             	: “1876”  	`  
 `};`
 
-`TwitterShare event payload`  
+* `TwitterShare event payload`  
 `{`  
             `'eventType'             	: “UserAction”,`  
             `'eventName'             	: “twitterShare”,`  
@@ -123,7 +123,7 @@ Each event has its unique payload and has a common payload shared with all other
 `};`
 
 
-`EmailShare event payload`  
+* `EmailShare event payload`  
 `{`  
             `'eventType'             	: “UserAction”,`  
             `'eventName'             	: “emailShare”,`  
@@ -134,7 +134,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'assetId'             	: “1876”  	`  
 `};`
 
-`CopyUrlShare`  
+* `CopyUrlShare`  
 `{`  
             `'eventType'             	: “UserAction”,`  
             `'eventName'             	: “copyUrlShare”,`  
@@ -145,7 +145,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'assetId'             	: “1876”  	`  
 `};`
 
-`Like event payload`  
+* `Like event payload`  
 `{`  
             `'eventType'             	: “UserAction”,`  
             `'eventName'             	: “like”,`  
@@ -157,7 +157,7 @@ Each event has its unique payload and has a common payload shared with all other
 `};`
 
 
-`Player start event payload`  
+* `Player start event payload`  
 `{`  
             `'eventType'             	          : “Player”,`  
             `'eventName'             	          : “start”,`  
@@ -170,7 +170,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'ipAddress'             	           : “50.79.215.41”`  
 `};`
 
-`Player play event payload`  
+* `Player play event payload`  
  `{`  
              `'eventType'             	     : “Player”,`  
              `'eventName'                  : “play”,`  
@@ -184,7 +184,7 @@ Each event has its unique payload and has a common payload shared with all other
  `};`
 
 
-`Player resume event payload`  
+* `Player resume event payload`  
 `{`  
             `'eventType'             	     : “Player”,`  
             `'eventName'             	     : “resume”,`  
@@ -197,7 +197,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'ipAddress'             	     : “50.79.215.41”`  
 `};`
 
-`Player progress event payload`  
+* `Player progress event payload`  
 `{`  
             `'eventType'             	     : “Player”,`  
             `'eventName'             	     : “progress”,`  
@@ -210,7 +210,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'ipAddress'             	      : “50.79.215.41”`  
 `};`
 
-`Player pause event payload`  
+* `Player pause event payload`  
 `{`  
             `'eventType'             	      : “Player”,`  
             `'eventName'                    : “pause”,`  
@@ -223,7 +223,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'ipAddress'             	       : “50.79.215.41”`  
 `};`
 
-`Player end event payload`  
+* `Player end event payload`  
 `{`  
             `'eventType'             	       : “Player”,`  
             `'eventName'             	       : “end”,`  
@@ -236,7 +236,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'ipAddress'             	       : “50.79.215.41”`  
 `};`
 
-`Ad start event payload`  
+* `Ad start event payload`  
 `{`  
             `'eventType'             	       : “Ad”,`  
             `'eventName'             	       : “adStart”,`  
@@ -249,7 +249,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'ipAddress'             	        : “50.79.215.41”`  
 `};`
 
-`Ad pause event payload`  
+* `Ad pause event payload`  
 `{`  
             `'eventType'             	          : “Ad”,`  
             `'eventName'             	          : “adPause”,`  
@@ -262,7 +262,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'ipAddress'             	     : “50.79.215.41”`  
 `};`
 
-`Ad end payload`  
+* `Ad end payload`  
 `{`  
             `'eventType'             	      : “Ad”,`  
             `'eventName'             	      : “adEnd”,`  
@@ -275,7 +275,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'ipAddress'             	       : “50.79.215.41”`  
 `};`
 
-`Search event payload`  
+* `Search event payload`  
 `{`
             `'eventType'             	       : “Search”,`  
             `'eventName'             	       : “search”,`  
@@ -287,7 +287,7 @@ Each event has its unique payload and has a common payload shared with all other
             `'ipAddress'             	       : “50.79.215.41”`  
 `};`
 
-`Error event payload`  
+* `Error event payload`  
 `{`  
             `'eventType'             	       : “Error”,`  
             `'eventName'             	       : “error”,`  
