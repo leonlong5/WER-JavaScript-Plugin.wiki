@@ -45,7 +45,7 @@ Among these events, there are four events are automatically reported by WER. The
 ###  Report a Follow Event
 **Description**: Fire the event when follows/unfollows a channel is called, user should make sure the follow/unfollow request is successful before this function is triggered.
 
-**Syntax**: EventReportBuilder.reportFollow(follow_status, channel_id, video_id);
+**Syntax**: `EventReportBuilder.reportFollow(follow_status, channel_id, video_id)`
 
 **Parameters**:
 follow_status
@@ -63,13 +63,13 @@ A number indicate the video id
 Default value: ‐1
 
 **Example**:
-EventReportBuilder.reportFollow(‘follow’, 10873, 3742);
+`EventReportBuilder.reportFollow(‘follow’, 10873, 3742)`
 
 
 ### Report a Share Event 
 **Description**: Fire the event when user shares a video via facebookShare, twitterShare, emailVideo, copyUrl or like a video, user simply call this when a share function is triggered. 
 
-**Syntax**: EventReportBuilder.reportShare(Share_status, asset_id); 
+**Syntax**: `EventReportBuilder.reportShare(Share_status, asset_id)` 
 
 **Parameters**: 
 share_status 
@@ -77,13 +77,13 @@ Type : String
 Value: selection from the list of facebookShare, twitterShare, emailShare, copyUrl and like Asset_id 
 Type: Number A number indicate the asset id 
 
-**Example**: EventReportBuilder.reportShare(‘facebookShare’, 1073);
+**Example**: `EventReportBuilder.reportShare(‘facebookShare’, 1073)`
 
 ### Report a Video Play State Change Event 
 
 **Description**: Fire the event while video play state changes; this function should be called when the play state is changed, the play state includes play, pause, start, resume, progress and end. 
 
-**Syntax**: EventReportBuilder.reportPlayState(video_status, offset, perceivedBandWidth, assetInfo.assetId); 
+**Syntax**: `EventReportBuilder.reportPlayState(video_status, offset, perceivedBandWidth, assetInfo.assetId)`
 
 **Parameters**: 
 video_status 
@@ -103,14 +103,14 @@ Asset_id
 Type: Number 
 A number indicate the asset id 
 
-**Example**: onBCPlayStateChanged(state){ EventReportBuilder.reportPlayState(‘play’, 12, 4650000, 1867); }
+**Example**: `onBCPlayStateChanged(state){ EventReportBuilder.reportPlayState(‘play’, 12, 4650000, 1867); }`
 
 
 ### Report Ad Play State Change Event 
 
 **Description**: Fire the event while ad play state changes; this function should be called when the play state is changed, the play state includes play, pause, and end. 
 
-**Syntax**: EventReportBuilder.reportAdState(ads_status, offset, perceivedBandWidth(), assetInfo.assetId); 
+**Syntax**: `EventReportBuilder.reportAdState(ads_status, offset, perceivedBandWidth(), assetInfo.assetId)` 
 
 **Parameters**: ads_status Type: String A string indicate the ads status Value : selection of play, pause, and end, or a variable Offset Type: number 4 A number indicate the current ads progress coordinates from the beginning PerceivedBandWidth Type: number A number indicate the perceived band width Default value : N/A Asset_id Type: Number A number indicate the asset id Example: EventReportBuilder. reportAdState (‘adStart’, 0, 4650000, 1867); 
 
@@ -118,17 +118,17 @@ A number indicate the asset id
 
 **Description**: Fire the event when search function is triggered. 
 
-**Syntax**: EventReportBuilder.reportUserSearch(searchQuery, items); 
+**Syntax**: `EventReportBuilder.reportUserSearch(searchQuery, items)`
 
 **Parameters**: searchQuery Type: String A string indicate the search query Items Type: number A number indicate the total number of items for this search 
 
-**Example**: EventReportBuilder.reportUserSearch(‘fun’, 214); 
+**Example**: `EventReportBuilder.reportUserSearch(‘fun’, 214)`
 
 ### Report an Error Event 
 
 **Description**: Fire the event when error is caught. 
 
-**Syntax**: EventReportBuilder.reportError(uuid, offendingURL, errorCode): 
+**Syntax**: `EventReportBuilder.reportError(uuid, offendingURL, errorCode)` 
 
 **Parameters**: 
 Uuid 
@@ -143,5 +143,5 @@ errorCode
 Type: number
 A number indicate the error status code 
 
-**Example**: EventReportBuilder.reportAdState (‘adStart’, 0, 4650000, 1867);
+**Example**: `EventReportBuilder.reportAdState (‘adStart’, 0, 4650000, 1867)`
 
