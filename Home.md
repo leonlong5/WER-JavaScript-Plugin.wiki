@@ -28,3 +28,7 @@ For example:
     `reportEvent 	:   	true`
 
 `}`
+
+JQuery Cookie is also needed to make XER Js plugin work; JQuery Cookie can be downloaded via the link below:
+
+https://plugins.jquery.com/cookie/
