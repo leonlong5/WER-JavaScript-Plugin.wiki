@@ -38,7 +38,7 @@ LifeCycle
 
 Among these events, there are four events are automatically reported by WER. They are appStart, appEnd, heartBeat and click. User can report the rest of events manually.
 
-## Report a Follow Event
+###  Report a Follow Event
 **Description**: Fire the event when follows/unfollows a channel is called, user should make sure the follow/unfollow request is successful before this function is triggered.
 
 **Syntax**: EventReportBuilder.reportFollow(follow_status, channel_id, video_id);
@@ -60,3 +60,17 @@ Default value: ‐1
 
 **Example**:
 EventReportBuilder.reportFollow(‘follow’, 10873, 3742);
+
+
+### Report a Share Event 
+**Description**: Fire the event when user shares a video via facebookShare, twitterShare, emailVideo, copyUrl or like a video, user simply call this when a share function is triggered. 
+
+**Syntax**: EventReportBuilder.reportShare(Share_status, asset_id); 
+
+**Parameters**: 
+share_status 
+Type : String 
+Value: selection from the list of facebookShare, twitterShare, emailShare, copyUrl and like Asset_id 
+Type: Number A number indicate the asset id 
+
+**Example**: EventReportBuilder.reportShare(‘facebookShare’, 1073);
