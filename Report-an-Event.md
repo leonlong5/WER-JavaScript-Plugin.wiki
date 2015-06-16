@@ -100,3 +100,44 @@ Type: Number
 A number indicate the asset id 
 
 **Example**: onBCPlayStateChanged(state){ EventReportBuilder.reportPlayState(‘play’, 12, 4650000, 1867); }
+
+
+### Report Ad Play State Change Event 
+
+**Description**: Fire the event while ad play state changes; this function should be called when the play state is changed, the play state includes play, pause, and end. 
+
+**Syntax**: EventReportBuilder.reportAdState(ads_status, offset, perceivedBandWidth(), assetInfo.assetId); 
+
+**Parameters**: ads_status Type: String A string indicate the ads status Value : selection of play, pause, and end, or a variable Offset Type: number 4 A number indicate the current ads progress coordinates from the beginning PerceivedBandWidth Type: number A number indicate the perceived band width Default value : N/A Asset_id Type: Number A number indicate the asset id Example: EventReportBuilder. reportAdState (‘adStart’, 0, 4650000, 1867); 
+
+### Report a Search Event 
+
+**Description**: Fire the event when search function is triggered. 
+
+**Syntax**: EventReportBuilder.reportUserSearch(searchQuery, items); 
+
+**Parameters**: searchQuery Type: String A string indicate the search query Items Type: number A number indicate the total number of items for this search 
+
+**Example**: EventReportBuilder.reportUserSearch(‘fun’, 214); 
+
+### Report an Error Event 
+
+**Description**: Fire the event when error is caught. 
+
+**Syntax**: EventReportBuilder.reportError(uuid, offendingURL, errorCode): 
+
+**Parameters**: 
+Uuid 
+Type: string 
+A number indicate the tracking id obtained from Fabric 
+
+offendingURL 
+Type: String 
+A string indicate the offending URL 
+
+errorCode 
+Type: number
+A number indicate the error status code 
+
+**Example**: EventReportBuilder.reportAdState (‘adStart’, 0, 4650000, 1867);
+
