@@ -18,6 +18,7 @@ http://analytics-js-plugins.s3-website-us-east-1.amazonaws.com/analytics/configu
 The configuration.js defines a js global variable as Json format, the Json variable contains four keys, and user can modify the value of each key with constant value or JS call back functions.
 
 For example:
+
 `Appconfig ={`
 `appName : 'Web App',`
 `userId : function(){return '10187'},`
