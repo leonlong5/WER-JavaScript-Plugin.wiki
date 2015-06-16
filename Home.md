@@ -12,4 +12,15 @@ To use WER JS plug in, a user needs include three js files into his app. They ar
 <script type="text/javascript" src="http://analytics-js-plugins.s3-website-us-east-1.amazonaws.com/analytics/userevent-reporter-jquery.js"></script>
 
 A user also needs download configuration.js via the link below and save it in JavaScript directory:
+
 http://analytics-js-plugins.s3-website-us-east-1.amazonaws.com/analytics/configuration.js
+
+The configuration.js defines a js global variable as Json format, the Json variable contains four keys, and user can modify the value of each key with constant value or JS call back functions.
+
+For example:
+`Appconfig ={`
+`appName : 'Web App',`
+`userId : function(){return '10187'},`
+`zipCode : function(){ return 94089},`
+`reportEvent : true`
+`}`
