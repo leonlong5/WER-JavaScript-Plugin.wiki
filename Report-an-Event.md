@@ -35,3 +35,28 @@ LifeCycle
 
 7. Error
   * Error (how to report error event)
+
+Among these events, there are four events are automatically reported by WER. They are appStart, appEnd, heartBeat and click. User can report the rest of events manually.
+
+## Report a Follow Event
+**Description**: Fire the event when follows/unfollows a channel is called, user should make sure the follow/unfollow request is successful before this function is triggered.
+
+**Syntax**: EventReportBuilder.reportFollow(follow_status, channel_id, video_id);
+
+**Parameters**:
+follow_status
+Type: String
+A string indicate the follow status
+Value: follow or unfollow
+
+channel_id
+Type: Number
+A number indicate the channel id
+
+video_id
+Type: number
+A number indicate the video id
+Default value: ‐1
+
+**Example**:
+EventReportBuilder.reportFollow(‘follow’, 10873, 3742);
