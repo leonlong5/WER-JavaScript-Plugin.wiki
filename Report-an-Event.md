@@ -1,7 +1,6 @@
-There are seven types of twenty-­‐one eligible events that can be reported to FAS listed as below.
+There are seven types of twenty-one eligible events that can be reported to FAS listed as below.
 
-1. App
-LifeCycle
+1. App LifeCycle
   * appStart
   * appEnd
 
@@ -9,15 +8,15 @@ LifeCycle
   * heartBeat
 
 3. UserAction
-  * Click
-  * Follow(how to report follow event)
-  * Unfollow(how to report unfollow event)
-  * FacebookShare(how to report facebookShare event)
-  * TwitterShare(how to report twitterShare event)
+  * Click (for desktop)
+  * Touchstart (for tablet and mobile) 
+  * Follow (how to report follow event)
+  * Unfollow (how to report unfollow event)
+  * FacebookShare (how to report facebookShare event)  
+  * TwitterShare (how to report twitterShare event)
   * EmailShare (how to report EmailShare event)
   * CopyUrlShare (how to report copyUrlShare event)
   * Like (how to report like event)
-
 4. Player
   * Start (how to report player start event)
   * Play (how to report player play event)
@@ -43,7 +42,7 @@ Among these events, there are four events are automatically reported by WER. The
 ***
 
 ###  Report a Follow Event
-**Description**: Fire the event when follows/unfollows a channel is called, user should make sure the follow/unfollow request is successful before this function is triggered.
+**Description**: Fire the event when follows/unfollows a channel is called, user should make sure the follow/unfollow request is successful before this function is triggered. 
 
 **Syntax**: `EventReportBuilder.reportFollow(follow_status, channel_id, video_id)`
 
