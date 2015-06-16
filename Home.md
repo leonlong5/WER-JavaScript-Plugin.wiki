@@ -20,12 +20,8 @@ The configuration.js defines a js global variable as Json format, the Json varia
 For example:
 
 `Appconfig ={`
-
 `appName : 'Web App',`
-
 `userId : function(){return '10187'},`
-
 `zipCode : function(){ return 94089},`
-
 `reportEvent : true`
 `}`
