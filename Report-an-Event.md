@@ -49,18 +49,18 @@ Among these events, there are four events are automatically reported by WER. The
 
 **Parameters**:
 follow_status
-Type: String
-A string indicate the follow status
-Value: follow or unfollow
+* Type: String
+* A string indicate the follow status
+* Value: follow or unfollow
 
 channel_id
-Type: Number
-A number indicate the channel id
+* Type: Number
+* A number indicate the channel id
 
 video_id
-Type: number
-A number indicate the video id
-Default value: ‐1
+* Type: number
+* A number indicate the video id
+* Default value: ‐1
 
 **Example**:
 `EventReportBuilder.reportFollow(‘follow’, 10873, 3742)`
@@ -73,9 +73,9 @@ Default value: ‐1
 
 **Parameters**: 
 share_status 
-Type : String 
-Value: selection from the list of facebookShare, twitterShare, emailShare, copyUrl and like Asset_id 
-Type: Number A number indicate the asset id 
+* Type : String 
+* Value: selection from the list of facebookShare, twitterShare, emailShare, copyUrl and like Asset_id 
+* Type: Number A number indicate the asset id 
 
 **Example**: `EventReportBuilder.reportShare(‘facebookShare’, 1073)`
 
@@ -87,21 +87,21 @@ Type: Number A number indicate the asset id
 
 **Parameters**: 
 video_status 
-Type: String 
-A string indicate the video status 
-Value : selection of play, pause, start, resume, progress and end, or a variable 
+* Type: String 
+* A string indicate the video status 
+* Value : selection of play, pause, start, resume, progress and end, or a variable 
 
 Offset 
-Type: number 
-A number indicate the current video progress coordinates from the beginning 
+* Type: number 
+* A number indicate the current video progress coordinates from the beginning 
 
 PerceivedBandWidth 
-Type: number A number indicate the perceived band width Default 
-Value : N/A 
+* Type: number A number indicate the perceived band width Default 
+* Value : N/A 
 
 Asset_id 
-Type: Number 
-A number indicate the asset id 
+* Type: Number 
+* A number indicate the asset id 
 
 **Example**: `onBCPlayStateChanged(state){ EventReportBuilder.reportPlayState(‘play’, 12, 4650000, 1867); }`
 
@@ -112,7 +112,27 @@ A number indicate the asset id
 
 **Syntax**: `EventReportBuilder.reportAdState(ads_status, offset, perceivedBandWidth(), assetInfo.assetId)` 
 
-**Parameters**: ads_status Type: String A string indicate the ads status Value : selection of play, pause, and end, or a variable Offset Type: number 4 A number indicate the current ads progress coordinates from the beginning PerceivedBandWidth Type: number A number indicate the perceived band width Default value : N/A Asset_id Type: Number A number indicate the asset id Example: EventReportBuilder. reportAdState (‘adStart’, 0, 4650000, 1867); 
+**Parameters**: 
+
+ads_status 
+* Type: String 
+* A string indicate the ads status 
+* Value : selection of play, pause, and end, or a variable 
+
+Offset 
+* Type: number 
+* A number indicate the current ads progress coordinates from the beginning 
+
+PerceivedBandWidth 
+* Type: number 
+* A number indicate the perceived band width 
+* Default value : N/A 
+
+Asset_id 
+* Type: Number 
+* A number indicate the asset id 
+
+**Example**: `EventReportBuilder. reportAdState (‘adStart’, 0, 4650000, 1867); `
 
 ### Report a Search Event 
 
@@ -120,7 +140,15 @@ A number indicate the asset id
 
 **Syntax**: `EventReportBuilder.reportUserSearch(searchQuery, items)`
 
-**Parameters**: searchQuery Type: String A string indicate the search query Items Type: number A number indicate the total number of items for this search 
+**Parameters**: 
+
+searchQuery 
+Type: String 
+A string indicate the search query 
+
+Items 
+Type: number 
+A number indicate the total number of items for this search 
 
 **Example**: `EventReportBuilder.reportUserSearch(‘fun’, 214)`
 
