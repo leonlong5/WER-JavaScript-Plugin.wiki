@@ -38,6 +38,9 @@ LifeCycle
 
 Among these events, there are four events are automatically reported by WER. They are appStart, appEnd, heartBeat and click. User can report the rest of events manually.
 
+
+***
+
 ###  Report a Follow Event
 **Description**: Fire the event when follows/unfollows a channel is called, user should make sure the follow/unfollow request is successful before this function is triggered.
 
