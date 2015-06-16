@@ -48,6 +48,7 @@ Among these events, there are four events are automatically reported by WER. The
 **Syntax**: `EventReportBuilder.reportFollow(follow_status, channel_id, video_id)`
 
 **Parameters**:
+
 follow_status
 * Type: String
 * A string indicate the follow status
@@ -72,6 +73,7 @@ video_id
 **Syntax**: `EventReportBuilder.reportShare(Share_status, asset_id)` 
 
 **Parameters**: 
+
 share_status 
 * Type : String 
 * Value: selection from the list of facebookShare, twitterShare, emailShare, copyUrl and like Asset_id 
@@ -86,6 +88,7 @@ share_status
 **Syntax**: `EventReportBuilder.reportPlayState(video_status, offset, perceivedBandWidth, assetInfo.assetId)`
 
 **Parameters**: 
+
 video_status 
 * Type: String 
 * A string indicate the video status 
@@ -159,6 +162,7 @@ A number indicate the total number of items for this search
 **Syntax**: `EventReportBuilder.reportError(uuid, offendingURL, errorCode)` 
 
 **Parameters**: 
+
 Uuid 
 Type: string 
 A number indicate the tracking id obtained from Fabric 
