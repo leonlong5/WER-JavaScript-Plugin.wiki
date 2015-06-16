@@ -74,3 +74,29 @@ Value: selection from the list of facebookShare, twitterShare, emailShare, copyU
 Type: Number A number indicate the asset id 
 
 **Example**: EventReportBuilder.reportShare(‘facebookShare’, 1073);
+
+### Report a Video Play State Change Event 
+
+**Description**: Fire the event while video play state changes; this function should be called when the play state is changed, the play state includes play, pause, start, resume, progress and end. 
+
+**Syntax**: EventReportBuilder.reportPlayState(video_status, offset, perceivedBandWidth, assetInfo.assetId); 
+
+**Parameters**: 
+video_status 
+Type: String 
+A string indicate the video status 
+Value : selection of play, pause, start, resume, progress and end, or a variable 
+
+Offset 
+Type: number 
+A number indicate the current video progress coordinates from the beginning 
+
+PerceivedBandWidth 
+Type: number A number indicate the perceived band width Default 
+Value : N/A 
+
+Asset_id 
+Type: Number 
+A number indicate the asset id 
+
+**Example**: onBCPlayStateChanged(state){ EventReportBuilder.reportPlayState(‘play’, 12, 4650000, 1867); }
