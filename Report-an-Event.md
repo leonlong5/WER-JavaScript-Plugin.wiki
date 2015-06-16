@@ -17,6 +17,7 @@ LifeCycle
   * EmailShare (how to report EmailShare event)
   * CopyUrlShare (how to report copyUrlShare event)
   * Like (how to report like event)
+
 4. Player
   * Start (how to report player start event)
   * Play (how to report player play event)
